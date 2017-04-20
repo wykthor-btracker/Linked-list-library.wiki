@@ -175,4 +175,3 @@ void joinList(node,node);
 Takes in any two nodes belonging to diferent lists, and join the needed pointers so they become a single list.
 You can give it two nodes of the same list, but that will make it circular, code isn't implemented to deal with circular linked lists.
 ***
-***
