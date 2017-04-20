@@ -1,8 +1,16 @@
 # Linked lists library wiki
 ## Quick-reference
-* 
+* [Moving through the list](#moving-through-the-list)
+* [Initializing the elements or list](#Initializing-the-elements-or-list)
+* [Insertion and removal operations](#insertion-and-removal-operations)
+* [Search algorithms](#search-algorithms)
+* [Validation](#validation)
+* [Operations between nodes](#operations-between-nodes)
+* [Sublist generation](#sublist-generation)
+* [Sorting algorithms](#sorting-algorithms)
+* [List concatenation](#list-concatenation)
 ## Documentation
-[Moving](#moving-through-the-list)
+
 ### Moving through the list.
 ```C
 node last(node);
@@ -36,7 +44,7 @@ void iterCounter(node);
 Iterates through a linked list, going from the node given as argument and moving backwards until the head of the list. Recursive.
 ***
 
-### Initializing the elements/list
+### Initializing the elements or list
 ```C
 void new(int,node);
 ```
