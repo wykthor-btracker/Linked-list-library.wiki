@@ -82,7 +82,7 @@ void postInsert(int,node);
 ```
 Inserts a element after the given node as argument, as in the example: b->c
 ***
-```
+```C
 insert(3,c)
 ```  
 b->c->d. d contains 3.
