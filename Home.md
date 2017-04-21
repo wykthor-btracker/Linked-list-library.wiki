@@ -1,7 +1,7 @@
 # Linked lists library wiki
 ## Quick-reference
 * [Moving through the list](#moving-through-the-list)
-* [Initializing the elements or list](#Initializing-the-elements-or-list)
+* [Initializing the elements or list](#initializing-the-elements-or-list)
 * [Insertion and removal operations](#insertion-and-removal-operations)
 * [Search algorithms](#search-algorithms)
 * [Validation](#validation)
