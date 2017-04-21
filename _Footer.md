@@ -1,0 +1,1 @@
+[Back to the top](#linked-lists-library-wiki)
