@@ -75,13 +75,16 @@ To the cell n steps away from the starting point, and removes that cell.
 ```C
 void preInsert(int,node);
 ```
-Inserts a element before the given node as argument, as in the exemple: b->c insert(3,c) = b->d->c. d contains 3.
+Inserts a element before the given node as argument, as in the exemple: 
+```C
+b->c insert(3,c)
+``` 
+b->d->c. d contains 3.
 ***
 ```C
 void postInsert(int,node);
 ```
 Inserts a element after the given node as argument, as in the example: b->c
-***
 ```C
 insert(3,c)
 ```  
