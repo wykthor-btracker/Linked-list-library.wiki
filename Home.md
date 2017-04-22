@@ -29,6 +29,24 @@ Iterates through the linked list, first argument is used to refer to the number 
 Third argument is the flag used to signal which way, 1 for going towards the end, 0 for going towarsd the start.
 ***
 ```C
+void iterCall(node cell,void (*func)(node));
+```
+Receives an starting node and a function as argument, then iterates through the list,
+calling the given function, before proceeding to the next element, recursive.
+The only condition for the function is that its only argument is a node object.
+Ex:
+```C
+...
+void value(node cell)
+{
+    printf("current value is %d",cell->cont);
+}
+iterCall(cell,value);
+...
+```
+That would iterate through the list and print the value of each node it passes by.
+***
+```C
 void iterAddr(node);
 ```
 Iterates through a Linked list, but prints out the address of the element, instead of the content.
